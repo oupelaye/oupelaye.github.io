@@ -17,6 +17,27 @@ export default function App() {
             <h2 className="text-xl font-bold">We Are Oupelaye Studio</h2>
             <h3>An indie game studio from Quebec, Canada</h3>
           </div>
+          <div className="flex flex-col items-center gap-4">
+            <div className="flex items-center gap-8">
+              <a href="https://oupelaye.itch.io" target="_blank">
+                <img src="/images/itch.svg" />
+              </a>
+              <a href="https://steamcommunity.com/profiles/oupelaye" target="_blank">
+                <img src="/images/steam.svg" />
+              </a>
+            </div>
+            <div className="flex items-center gap-8">
+              <a href="mailto:oupelaye.studio@gmail.com" target="_blank">
+                <img src="/images/email.svg" />
+              </a>
+              <a href="https://youtube.com/@oupelaye.studio" target="_blank">
+                <img src="/images/youtube.svg" />
+              </a>
+              <a href="https://discord.gg/vHWTVD5t" target="_blank">
+                <img src="/images/discord.svg" />
+              </a>
+            </div>
+          </div>
         </div>
         <div className="relative flex-1 overflow-hidden">
           <Canvas camera={{ position: [0, 1, 8], fov: 60 }}>
@@ -27,24 +48,6 @@ export default function App() {
           </Canvas>
         </div>
       </div>
-
-      <footer className="flex flex-wrap justify-center items-center p-8 gap-8">
-        <a href="mailto:oupelaye.studio@gmail.com" target="_blank">
-          <img src="/images/email.svg" />
-        </a>
-        <a href="https://oupelaye.itch.io" target="_blank">
-          <img src="/images/itch.svg" />
-        </a>
-        <a href="https://steamcommunity.com/profiles/oupelaye" target="_blank">
-          <img src="/images/steam.svg" />
-        </a>
-        <a href="https://youtube.com/@oupelaye.studio" target="_blank">
-          <img src="/images/youtube.svg" />
-        </a>
-        <a href="https://discord.gg/vHWTVD5t" target="_blank">
-          <img src="/images/discord.svg" />
-        </a>
-      </footer>
     </div>
   );
 }
