@@ -27,4 +27,6 @@ export default function Model(props: ThreeElements["group"]) {
   );
 }
 
-useGLTF.preload("./models/grimace.glb");
+if (typeof window !== "undefined") {
+  useGLTF.preload("./models/grimace.glb");
+}

@@ -1,0 +1,11 @@
+packages:
+  - .
+
+minimumReleaseAgeExclude:
+  - '@astrojs/language-server@2.17.5'
+  - '@astrojs/markdown-satteri@0.5.1'
+  - '@astrojs/react-renderer@0.1.6'
+  - '@astrojs/react@7.1.11'
+  - '@astrojs/vite-plugin-astro@0.1.8'
+  - '@vitejs/plugin-react@6.4.0'
+  - astro@7.5.3
