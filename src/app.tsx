@@ -33,7 +33,7 @@ export default function App() {
               <a href="https://youtube.com/@oupelaye.studio" target="_blank">
                 <img src="/images/youtube.svg" />
               </a>
-              <a href="https://discord.gg/vHWTVD5t" target="_blank">
+              <a href="https://discord.com/invite/3WRcJp28c" target="_blank">
                 <img src="/images/discord.svg" />
               </a>
             </div>
