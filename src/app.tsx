@@ -22,7 +22,10 @@ export default function App() {
               <a href="https://oupelaye.itch.io" target="_blank">
                 <img src="/images/itch.svg" />
               </a>
-              <a href="https://steamcommunity.com/profiles/oupelaye" target="_blank">
+              <a
+                href="https://steamcommunity.com/profiles/oupelaye"
+                target="_blank"
+              >
                 <img src="/images/steam.svg" />
               </a>
             </div>

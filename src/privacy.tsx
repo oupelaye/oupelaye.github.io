@@ -2,6 +2,9 @@ export default function PrivacyPolicy() {
   return (
     <main className="mx-auto max-w-2xl px-6 py-12 leading-relaxed text-neutral-200 sm:py-16">
       <h1 className="mt-4 text-4xl font-black text-white">Privacy Policy</h1>
+      <p className="mt-2 text-sm text-neutral-400">
+        Last update: <time dateTime="2026-12-22">December 22, 2026</time>
+      </p>
       <p className="mt-4">
         This policy applies to games published by Oupelaye Studio.
       </p>
